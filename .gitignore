@@ -1,0 +1,13 @@
+# Python
+__pycache__/
+*.py[cod]
+.venv/
+.ruff_cache/
+
+# Local data and logs (docker bind mounts)
+data/
+logs/
+
+# Env
+.env
+.mypy_cache/
